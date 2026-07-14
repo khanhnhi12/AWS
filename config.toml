@@ -1,4 +1,4 @@
-baseURL = ""
+baseURL = "https://khanhnhi12.github.io/AWS/"
 relativeURLs = false
 canonifyURLs = false
 defaultContentLanguage = "en"
