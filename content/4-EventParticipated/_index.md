@@ -20,7 +20,7 @@ During the internship period, I attended 3 events from the AWS/FCAJ community. T
 ---
 
 ### [Event 2](4.2-Event2/)
-&emsp;**Event Name:** AWS Study Group Meetup 06/06/2026
+&emsp;**Event Name:** Event Meetup 
 
 &emsp;**Date & Time:** 09:00, 06/06/2026
 
